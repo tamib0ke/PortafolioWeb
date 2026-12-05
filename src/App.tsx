@@ -201,7 +201,7 @@ function App() {
               <span aria-hidden className="pulse pulse-3" />
             </button>
             <a
-              href="/Docs/CV-Tamara-Bonilla.pdf"
+              href="/Docs/Tamara_Bonilla_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex text-xl items-center px-6 py-3 text-fuchsia-200 hover:text-fuchsia-100 underline-offset-8 hover:underline"
