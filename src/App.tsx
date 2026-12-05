@@ -68,10 +68,11 @@ const projects: Project[] = [
   {
     title: 'Puramente',
     img: '/img/project1.png',
-    text: 'Learning games for elementary school students in Costa Rica. Teachers edit the questions in each game and follow their students’ progress.',
+    text: 'Learning games for elementary school students in Costa Rica. Teachers edit the questions in each game and follow their students’ progress. Credentials: User:estudiante@gmail.com Password:Puramente2025!',
     stack: ['React', 'TypeScript', 'Tailwind', 'Laravel'],
     github: 'https://github.com/tallermulti2025-PM/PuraMente---Producci-n.git',
-    demo: 'https://puramente.vercel.app/',
+    demo: 'https://puramente-cloudfare.alecfer1204.workers.dev',
+    
   },
   {
     title: 'FemSafe',
